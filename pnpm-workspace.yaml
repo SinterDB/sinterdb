@@ -25,3 +25,18 @@ minimumReleaseAgeExclude:
   - "@vitest/spy@5.0.4 || 5.0.5"
   - vitest@5.0.4 || 5.0.5
   - cladux-ui@0.4.1
+  - "@microsoft/api-extractor-model@7.33.20"
+  - "@microsoft/api-extractor@7.61.2"
+  - "@rushstack/node-core-library@5.26.0"
+  - "@rushstack/terminal@0.24.12"
+  - "@rushstack/ts-command-line@5.3.22"
+  - rimraf@6.1.6
+  - "@shikijs/core@4.7.0"
+  - "@shikijs/engine-javascript@4.7.0"
+  - "@shikijs/engine-oniguruma@4.7.0"
+  - "@shikijs/langs@4.7.0"
+  - "@shikijs/primitive@4.7.0"
+  - "@shikijs/themes@4.7.0"
+  - "@shikijs/types@4.7.0"
+  - markdown-it@15.2.0
+  - shiki@4.7.0
